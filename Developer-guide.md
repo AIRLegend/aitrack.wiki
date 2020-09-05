@@ -11,7 +11,7 @@ This guide is aimed at developers who want to contribute to the project.
 
 ## Setting up the project
 
-1. Clone this repo: `git clone https://github.com/AIRLegend/aitracker`
+1. Clone this repo: ` git clone --recurse-submodules https://github.com/AIRLegend/aitrack`
 2. Cd into the directory: `cd aitracker`.
 3. Download and unpack dependencies: `cmake .`
 4. Open `Camera.sln` with Visual Studio (or build it with `msbuild Camera.sln`).
