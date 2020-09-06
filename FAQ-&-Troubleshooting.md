@@ -31,7 +31,7 @@ Anything with more resolution than 224x224 should work well. The quality differe
 Well, FacetrackNoIR it's a great program, but it has a drawback: its age. It has been lying around for years and it's technology is getting obsolete. One of the main reasons I started AITrack development was because FacetrackNoIR didn't work in slightly low light conditions (thing that AITrack can do). If you have this problem, then you should check out AITrack.
 
 ### Why should I test this if I already have a TrackIR?
-You probably shouldn't. The main reason you could want to test this is that setting up your TrackIR can be a mess, even more if you have cables. Also, it's fragile, so you have a chance of breaking it. AITrack has not reached AITrack's quality yet, but it's more than enough for casual use  if you already have a TrackIR.
+You probably shouldn't. The main reason you could want to test this is that setting up your TrackIR can be a mess, even more if you have cables. Also, it's fragile, so you have a chance of breaking it. AITrack has not reached TrackIR's quality yet, but it's more than enough for casual use  if you already have a TrackIR.
 
 ### What is the difference between the models (Fast/Medium/Heavy)?
 Those names refer to the three types of neural networks avilable to do the facial tracking. Roughly, Fast=Simpler and Heavy=More complex. The more complexity a neural network has, the more CPU it consumes, but also, the more resilient to low light/extreme head angles it can handle. Most users should be using the Fast one. You should only try Medium/Heavy if the pink points over your face are not being placed correctly
