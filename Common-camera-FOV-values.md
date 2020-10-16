@@ -1,7 +1,15 @@
+# Common camera FOVs (Field of View degrees)
+
+This page contains FOV values for common cameras. If you're currently using any not listed here or any entry is wrong, please, edit with it's right FOV value so other people can find this useful.
+
 | Camera  | FOV | Notes                  |
 |---------|-----|------------------------|
 | PS3 Eye | 56  |  Red dot setting       |
 | PS3 Eye | 75  |  Blue dot setting      |
-| PS3 Eye | 75  |  Blue dot setting      |
-| PS3 Eye | 75  |  Blue dot setting      |
-| PS3 Eye | 75  |  Blue dot setting      |
+| Logitech C922 Pro   | 78  |        |
+| Logitech C930e | 90 |        |
+| Microsoft LifeCam Studio | 75  |       |
+| AUSDOM 1080P HD | 65  |        |
+| Logitech Brio | 65  |       |
+|  Microsoft LifeCam HD-3000 | 68  |        |
+|  Microsoft LifeCam HD-3000 | 68  |        |
