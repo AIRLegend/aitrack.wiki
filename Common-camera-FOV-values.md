@@ -8,6 +8,7 @@ This page contains FOV values for common cameras. If you're currently using any 
 | PS3 Eye | 75  |  Blue dot setting      |
 | Logitech C922 Pro   | 78  |        |
 | Logitech C930e | 90 |        |
+| Logitech C270 | 60 |        |
 | Microsoft LifeCam Studio | 75  |       |
 | AUSDOM 1080P HD | 65  |        |
 | Logitech Brio | 65  |       |
