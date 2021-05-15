@@ -15,6 +15,7 @@ This page contains FOV values for common cameras. If you're currently using any 
 | Logitech Brio | 65  |       |
 |  Microsoft LifeCam HD-3000 | 68  |        |
 |  Microsoft LifeCam HD-3000 | 68  |        |
+|  Trust GXT 1160 Vero Streaming Webcam | 55  |        |
 
 And here some devices (smartphones/tablets/computers...)
 | Camera  | FOV | Notes                  |
