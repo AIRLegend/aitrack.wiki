@@ -6,6 +6,8 @@ This page contains FOV values for common cameras. If you're currently using any 
 |---------|-----|------------------------|
 | PS3 Eye | 56  |  Red dot setting       |
 | PS3 Eye | 75  |  Blue dot setting      |
+| Logitech C920 4:3 | 78 | for a 4:3 ratio |
+| Logitech C920 16:9 | 83 | for a 16:9 ratio |
 | Logitech C922 Pro   | 78  |        |
 | Logitech C930e | 90 |        |
 | Logitech C270 | 60 |        |
