@@ -1,6 +1,10 @@
 # Some videos of people using AITrack!  
 _(Ordered by age)_
 
+**ETS2**- v0.6.6
+
+[<img src="https://img.youtube.com/vi/9JTjaTWX5j8/hqdefault.jpg" width="50%">](https://www.youtube.com/watch?v=9JTjaTWX5j8)
+
 **XPlane 11 & DCS**- v0.6
 
 [<img src="https://img.youtube.com/vi/Z0wU6PieEeo/hqdefault.jpg" width="50%">](https://youtu.be/Z0wU6PieEeo)
