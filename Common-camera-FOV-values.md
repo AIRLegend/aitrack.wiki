@@ -24,4 +24,5 @@ And here some devices (smartphones/tablets/computers...)
 | Camera  | FOV | Notes                  |
 |---------|-----|------------------------|
 | Surface pro 4 | 80 |                   |
+| Samsung Galaxy S8 | 77 |
 
