@@ -17,7 +17,6 @@ This page contains FOV values for common cameras. If you're currently using any 
 | Microsoft LifeCam Studio | 75  |       |
 | AUSDOM 1080P HD | 65  |        |
 |  Microsoft LifeCam HD-3000 | 68  |        |
-|  Microsoft LifeCam HD-3000 | 68  |        |
 |  Trust GXT 1160 Vero Streaming Webcam | 55  |        |
 
 And here some devices (smartphones/tablets/computers...)
@@ -25,4 +24,5 @@ And here some devices (smartphones/tablets/computers...)
 |---------|-----|------------------------|
 | Surface pro 4 | 80 |                   |
 | Samsung Galaxy S8 | 77 |
+| Google Pixel 3/3XL | 76 |
 
