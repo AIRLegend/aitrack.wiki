@@ -19,6 +19,9 @@ The most common reason of this could be due to having too much Smoothing on the 
 
 Also, there have been some reports of Windows Game mode adding an artificial delay to AITrack or Opentrack. The root of the cause has not been found yet. 
 
+### My camera is not being recognized or the program crashes on launch
+In order to access webcams the "WINDOWS MEDIA FEATURE PACK" is necessary. As some Windows don't come with it installed, maybe that's the cause of your problem. You can download it [HERE](https://support.microsoft.com/en-us/topic/media-feature-pack-list-for-windows-n-editions-c1c6fffa-d052-8338-7a79-a4bb980a700a).
+
 # Questions
 
 ### I don't have a webcam. How can I use this?
