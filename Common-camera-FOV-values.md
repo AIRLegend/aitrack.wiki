@@ -11,6 +11,7 @@ This page contains FOV values for common cameras. If you're currently using any 
 | Logitech C922 Pro   | 78  |        |
 | Logitech C930e | 90 |        |
 | Logitech C270 | 60 |        |
+| Logitech C525 | 69 |        |
 | Logitech Quickcam Pro 9000 | 75 |    |
 | Logitech StreamCam | 78 |    |
 | Logitech Brio | 65  |       |
@@ -18,6 +19,7 @@ This page contains FOV values for common cameras. If you're currently using any 
 | AUSDOM 1080P HD | 65  |        |
 |  Microsoft LifeCam HD-3000 | 68  |        |
 |  Trust GXT 1160 Vero Streaming Webcam | 55  |        |
+
 
 And here some devices (smartphones/tablets/computers...)
 | Camera  | FOV | Notes                  |
