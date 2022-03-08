@@ -14,7 +14,7 @@ This page contains FOV values for common cameras. If you're currently using any 
 | Logitech C525 | 69 |        |
 | Logitech Quickcam Pro 9000 | 75 |    |
 | Logitech StreamCam | 78 |    |
-| Logitech Brio | 90  |       |
+| Logitech Brio | 90  |65 or 78 with LogiTune|
 | Microsoft LifeCam Studio | 75  |       |
 | AUSDOM 1080P HD | 65  |        |
 |  Microsoft LifeCam HD-3000 | 68  |        |
