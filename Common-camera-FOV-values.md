@@ -19,6 +19,7 @@ This page contains FOV values for common cameras. If you're currently using any 
 | AUSDOM 1080P HD | 65  |        |
 |  Microsoft LifeCam HD-3000 | 68  |        |
 |  Trust GXT 1160 Vero Streaming Webcam | 55  |        |
+| Razer Kiyo | 81.6 |        |    
 
 
 And here some devices (smartphones/tablets/computers...)
