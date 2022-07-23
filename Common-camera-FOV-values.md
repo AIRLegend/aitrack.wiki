@@ -28,4 +28,5 @@ And here some devices (smartphones/tablets/computers...)
 | Surface pro 4 | 80 |                   |
 | Samsung Galaxy S8 | 77 |
 | Google Pixel 3/3XL | 76 |
+| Xiaomi Redmi Note 9 Pro | 67.6 |
 
