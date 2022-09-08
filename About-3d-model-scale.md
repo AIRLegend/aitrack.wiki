@@ -1,3 +1,6 @@
+# NOTICE: This is obsolete since version 0.7.0. You should calibrate your face dimensions (only width) via the GUI in the Config window.
+---
+
 # Customize 3D Head model
 
 Update 0.6.5 introduces a new preview of a change which allows users to, hopefully, reduce glitching.
