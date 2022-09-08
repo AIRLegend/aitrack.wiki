@@ -8,6 +8,6 @@ Within AITrack there are several neural networks trained to recognize 68 facial 
 
 * **Heavy**: The most accurate model, but also the most CPU intensive. Use it when your hardware allows it.
 
-* **Very-Fast**: This is an **EXPERIMENTAL** model which should run a little bit more faster than *"Fast"* but being closer in accuracy to "Medium". Please, note that, as this is experimental, could change in future versions.
+* **Very-Fast** (since v0.7.0): This is an **EXPERIMENTAL** model which should run a little bit more faster than *"Fast"* but being closer in accuracy to "Medium". Please, note that, as this is experimental, could change in future versions.
 
 As a final remark, all models should work well under good lightning conditions, so make sure your face is well lit when using AITrack.
